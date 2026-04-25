@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cwdj1fv16uo2i"]
+
+[ext_resource type="Script" uid="uid://dt7wlqskdy3gi" path="res://scenes/GameContainer.cs" id="1_o5qli"]
+
+[node name="GameContainer" type="Node" unique_id=1325401078]
+script = ExtResource("1_o5qli")
+
+[node name="World" type="Node3D" parent="." unique_id=290892988]
+
+[node name="UI" type="Control" parent="." unique_id=683317777]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
